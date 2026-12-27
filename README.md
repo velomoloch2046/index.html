@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>旅途分帳手帳</title>
+  <title>旅行分帳</title>
 
   <!-- 手機加入主畫面 (PWA / Web App) Meta 標籤 -->
   <meta name="mobile-web-app-capable" content="yes" />
